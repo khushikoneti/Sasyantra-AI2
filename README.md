@@ -1,74 +1,133 @@
-Theme 5 : Public Services,Agri and Sustainability
-PS19-Agri Commodity Price Forecasting and Market Advisory
-Team - INNOVEXA
-Name:K Khushi      rollno:24ATA31088     College  :G Pullaiah college of engineering and technology
-Name:K Snehitha    rollno:25ATA31L15     College  :G Pullaiah college of engineering and technology
-Name:B Sony        rollno:24ATA31017     College  :G Pullaiah college of engineering and technology
-Name:p Dayamani    rollno:24ATA31134     College  :G Pullaiah college of engineering and technology
-Name:A Anjali      rollno:24ATA31007     College  :G Pullaiah college of engineering and technology
-Name:V Jayaprabha  rollno:24ATA31186     College  :G Pullaiah college of engineering and technology
+🌾 SASYANTRA AI
 
-SOLUTION OVERVIEW
-### Solution
+Empowering Farmers Through Artificial Intelligence
 
-An AI-powered farmer assistance system that collects real-time and historical mandi prices, predicts future crop prices, compares nearby markets, and provides smart selling recommendations to help farmers get better prices and reduce losses.
+AI-Powered Agricultural Commodity Price Forecasting & Market Advisory System
 
-### Overview
+SASYANTRA AI is an intelligent agricultural platform designed to help Indian farmers make informed selling decisions through crop price forecasting, mandi price comparison, profit analysis and AI-powered market recommendations.
 
-The system provides two portals:
+---
 
-* Emergency Portal: Displays the latest crop prices, nearby mandi rates, immediate selling advice, and alerts.
+🎯 Problem Statement
 
-* Long-Term Portal: Provides historical price trends, 2–4 week AI price forecasts, and forecast uncertainty.
+Agri Commodity Price Forecasting & Market Advisory
 
-Using Streamlit, Python, machine learning, and government market data, the platform delivers farmer-friendly insights through regional languages, voice assistance, graphs, and SMS-style summaries.
+Indian farmers often face uncertainty regarding agricultural commodity prices. Limited access to reliable market intelligence makes it difficult to predict future prices, compare different mandis and decide when and where to sell their produce.
 
-SETUP AND RUN STEPS
-### Set Up and Run Steps
+SASYANTRA AI aims to bridge this information gap using artificial intelligence and data-driven insights.
 
-* Install Python – Install Python 3.10 or above.
+💡 Our Solution
 
-* Install VS Code – Set up the code editor.
+SASYANTRA AI provides an integrated platform that helps farmers:
 
-* Install Git – For project version control.
+- Forecast agricultural commodity prices 2–4 weeks ahead.
+- Analyse historical crop price trends.
+- Compare prices across different mandis.
+- Calculate transportation expenses and estimated net profit.
+- Receive intelligent Sell Now / Wait recommendations.
+- Understand market insights through simple visualizations.
 
-* Create Project Folder – Create a folder for the Farmer AI Price Forecasting System.
+✨ Key Features
 
-* Create Virtual Environment – Set up an isolated Python environment.
+1. AI-Based Crop Price Forecasting
 
-* Install Required Libraries – Streamlit, Pandas, NumPy, Scikit-learn, Plotly and other dependencies.
+Analyse historical commodity prices and generate future price forecasts with uncertainty information.
 
-* Collect Dataset – Download historical mandi prices, crop data and weather data.
+2. Mandi Price Comparison
 
-* Preprocess Data – Handle missing values, outliers and date alignment.
+Compare available market prices to identify potentially better selling opportunities.
 
-* Build AI Model – Train and test the crop price forecasting model.
+3. Smart Selling Recommendations
 
-* Develop Streamlit Application – Create Emergency and Long-Term portals.
+Provide explainable Sell Now, Wait or Compare Markets recommendations based on available market information.
 
-* Integrate Market Advisory – Add mandi comparison, transport cost and selling recommendations.
+4. Profit Calculator
 
-* Run the Application – Launch the Streamlit app and test its features.
+Calculate estimated revenue, transportation expenses, selling costs and net profit.
 
-### Commands to run
+5. Interactive Dashboard
 
-```bash
-python -m venv venv
-```
+Visualize historical prices, predicted trends and market comparisons through interactive charts.
 
-```bash
-pip install streamlit pandas numpy scikit-learn plotly
-```
+6. Farmer-Friendly Experience
 
-```bash
-streamlit run app.py
-```
+Provide a simple, accessible interface designed around the needs of Indian farmers.
 
-Expected Result
+🏗️ System Architecture
 
-A working farmer-friendly AI web application with price predictions, mandi comparisons, graphs and selling advice.
+The application follows a modular architecture:
 
-ARCHITECTURE DAIGRAM
-![Project Image] (AI.jpeg)
+Frontend → Backend API → Machine Learning Engine → Database → Results Dashboard
 
+- Frontend collects farmer inputs and displays insights.
+- Backend processes requests and coordinates application services.
+- Machine learning analyses historical prices and generates forecasts.
+- Database stores relevant application and market information.
+- Advisory engine converts available information into understandable recommendations.
 
+🛠️ Technology Stack
+
+Component| Technologies
+Frontend| React, TypeScript
+Backend| Python, FastAPI
+Database| SQLite
+Machine Learning| Scikit-learn
+Data Processing| Pandas, NumPy
+Visualization| Recharts
+AI Integration| Google Gemini API, if implemented
+Version Control| Git, GitHub
+
+🔄 How It Works
+
+1. Farmer selects a crop and location.
+2. Application retrieves available historical and market price information.
+3. Machine learning model analyses price patterns.
+4. System generates future price estimates.
+5. Farmer compares available mandi prices.
+6. Profit calculator considers transportation and other expenses.
+7. Advisory module provides an understandable selling recommendation.
+
+📊 Expected Impact
+
+- Better access to agricultural market intelligence.
+- More informed crop-selling decisions.
+- Improved awareness of price movements.
+- Easier comparison of selling opportunities.
+- Potential reduction in losses caused by uninformed market decisions.
+
+👥 Team
+
+Project: SASYANTRA AI
+
+Team Size: 4 Members
+
+Developed as part of the Bolo & Build Hackathon by RepoRally.
+
+🚀 Future Scope
+
+- Regional language support.
+- Voice-based farmer interaction.
+- Integration with verified government market-price sources.
+- Weather-aware agricultural market insights.
+- Mobile application.
+- More advanced forecasting models.
+
+⚠️ Data Transparency
+
+Forecasts are estimates, not guaranteed future market prices. Recommendation quality depends on data availability and reliability.
+
+Historical, sample and live market data must be clearly distinguished. The system should not present sample data as verified real-time market information.
+
+📌 Project Status
+
+Developed as a hackathon project. Refer to the implemented features, source code and testing results for current functionality.
+
+📄 License
+
+This project is developed for educational and hackathon purposes.
+
+---
+
+SASYANTRA AI
+
+Smarter Insights. Better Decisions. Stronger Farmers. 🌱
